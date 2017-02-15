@@ -1,4 +1,4 @@
-Projektiplaan
+
 
 Tarkvara eesmärgiks on lihtsustada veoteenuse korraldamist erasektori tasandil. Loome võimaluse nii ettevõtetele leida endale klient, juhuks kui mõnel marsruudil peaks neil olema vaba ruumi veoteenuse osutamiseks kui ka eraisikutele, kes soovivad kiirelt, soodsalt ja mugavalt saata kaupa üle terve Eesti. 
 Projekti arendamine hõlmab endas kolme iteratsiooni, mis on ajalises vastavuses projekti kaitsmise kuupäevadega Tarkvaratehnika aines. Tõenäoliselt kohandatakse etappe vastavalt vajadusele. 
