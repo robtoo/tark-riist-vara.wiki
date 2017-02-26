@@ -7,7 +7,8 @@ Oleme välja arendamas platvormi, millel on lõpuks võimalik läbi kasutajaliid
 * Kasutaja registreerimine -
 * Kasutaja salvestamine andmebaasi - 
 * Rollivaliku tegemine - 
- * Andmebaasist info kuvamine -
+* Andmebaasist info kuvamine -
+
 ### Mittefunktsionaalsed nõuded
  * Kasutajasõbralikkus - 
  * Disain - 
