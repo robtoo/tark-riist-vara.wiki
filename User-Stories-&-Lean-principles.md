@@ -16,7 +16,8 @@
   * MVP - will start from a basic functions and UI of the programm in making and will develop its functonality and user friendliness in a time. 
 
 ###Create knowledge
-
+  * Constant information flow
+  * Timeline, reasonable & understandable tasks, using Aurelia etc does half of the work.
 
 ##User Stories
 
@@ -29,3 +30,12 @@
 ###II interatsioon 
 * Kasutajana on võimalus end registreerida kliendiks. Selleks on kaks võimalust - luues uue kliendikonto või kasutades Google pakutavat sisselogimist. 
 * Kasutajal on võimalus vaadata ja hallata enda sõite läbi nupu "Minu sõidud", kuvatakse informatsioon, mis on seotud registreeritud kasutaja lisatud kirjetega. 
+
+##Tehtud töö 
+
+###Sirelin Tallo
+Sirelin vastutab terve tarkvara front-endi eest. Ta on loonud esimese kuu aja jooksul märkimisväärse kasutajaliidese, millel on olemas ka juba mõningane funktsionaalsus rollivaliku ja kuulutuste vaatamise näol. 
+ 
+###Kelli Sepp
+
+###Robert Toomsalu
