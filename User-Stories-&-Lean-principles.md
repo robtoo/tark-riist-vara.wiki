@@ -1,5 +1,18 @@
 ##Lean Principles
+
 ###Build Quality In 
+  * Pair programming
+  * Frequent Interigation/Test Driven Development
+###Amplify learning 
+  * Continious learing and endorsing ourselves.
+###Empower the Team
+  * Everyone are equal, opinions can be variable. 
+  * Listen & discuss.
+  * Ready to help eachother. 
+###See the whole
+  * MVP - will start from a basic functions and UI of the programm in making and will develop its functonality and user friendliness in a time. 
+###Create knowledge
+
 
 ##User Stories
 
@@ -10,5 +23,5 @@
 * Kasutajana on võimalus kirjega lähemalt tutvumiseks see avada ('modal box' kujul) ning näha seal kontakte telfoninumbri ja emaili näol.
 
 ###II interatsioon 
-* Kasutajana on võimalus end registreerida kliendiks. Selleks on kaks võimalus - luues uue kliendikonto või kasutades Google pakutavat sisselogimist. 
+* Kasutajana on võimalus end registreerida kliendiks. Selleks on kaks võimalust - luues uue kliendikonto või kasutades Google pakutavat sisselogimist. 
 * Kasutajal on võimalus vaadata ja hallata enda sõite läbi nupu "Minu sõidud", kuvatakse informatsioon, mis on seotud registreeritud kasutaja lisatud kirjetega. 
