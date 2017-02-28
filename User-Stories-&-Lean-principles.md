@@ -41,5 +41,6 @@ Esmane andmebaas, mis omab samu veerge, mis on olemas "modal boxis" loodavas kir
 Sirelin vastutab terve tarkvara front-endi eest. Ta on loonud esimese kuu aja jooksul märkimisväärse kasutajaliidese, millel on olemas ka juba mõningane funktsionaalsus rollivaliku ja kuulutuste vaatamise näol. 
  
 ###Kelli Sepp
+Kelli on loonud andmebaasi, mis omandab ja hiljem ka kuvab veebirakenduses kirjetena üles laetud andmed. Kelli vastutab kõige eest, mis hõlmab endas back-endi. 
 
 ###Robert Toomsalu
