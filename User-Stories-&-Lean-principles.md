@@ -26,6 +26,7 @@
 * Võimalus lisada uusi kirjeid veoteenuse osutamiseks või teenuse tellimiseks. 
 * Kasutajana on võimalus vaadata juba lisatud kirjeid veoteenuse osutamiseks/veoteenuse tellimiseks. 
 * Kasutajana on võimalus kirjega lähemalt tutvumiseks see avada ('modal box' kujul) ning näha seal kontakte telfoninumbri ja emaili näol.
+
 Taskid: Esmane kasutajaliides, mis lubab teha rollivaliku. Kaks nuppu rolli valimiseks. Tehtud valik, peab viima eraldiseisvale lehele, mis näitab informatsiooni, mille on kasutajad sinna lisanud. Kirje lisamise võimalus, näiteks nupp, mis avatakse uues modal boxis ning laseb täita infoväljad etteantud parameetrite alusel. Kasutajaliidese visuaalne disain ning kasutajamugavus. Vastutab Sirelin. 
 Esmane andmebaas, mis omab samu veerge, mis on olemas "modal boxis" loodavas kirje vormis. Suhtleb veebilehega. Vastutab Kelli. 
 
