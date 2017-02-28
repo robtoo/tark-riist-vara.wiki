@@ -44,3 +44,4 @@ Sirelin vastutab terve tarkvara front-endi eest. Ta on loonud esimese kuu aja jo
 Kelli on loonud andmebaasi, mis omandab ja hiljem ka kuvab veebirakenduses kirjetena üles laetud andmed. Kelli vastutab kõige eest, mis hõlmab endas back-endi. 
 
 ###Robert Toomsalu
+Robert on projektijuht. Vastutab kõige eest, mis käsitleb endas analüüsi ning meeskonna kordineerimist. Roberti tööks on olnud vahearuannete koostamine, analüüside läbiviimine ning tarkvaranõuete kirjeldamine.  
