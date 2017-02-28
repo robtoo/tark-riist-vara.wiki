@@ -3,14 +3,18 @@
 ###Build Quality In 
   * Pair programming
   * Frequent Interigation/Test Driven Development
+
 ###Amplify learning 
   * Continious learing and endorsing ourselves.
+
 ###Empower the Team
   * Everyone are equal, opinions can be variable. 
   * Listen & discuss.
   * Ready to help eachother. 
+
 ###See the whole
   * MVP - will start from a basic functions and UI of the programm in making and will develop its functonality and user friendliness in a time. 
+
 ###Create knowledge
 
 
