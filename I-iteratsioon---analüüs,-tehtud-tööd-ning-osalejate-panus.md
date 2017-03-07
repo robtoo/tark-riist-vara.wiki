@@ -4,11 +4,30 @@ Oleme välja arendamas platvormi, millel on lõpuks võimalik läbi kasutajaliid
 
 ## Nõuded tarkvarale
 ### Funktsionaalsed nõuded
-* Kasutaja registreerimine -
-* Kasutaja salvestamine andmebaasi - 
-* Rollivaliku tegemine - 
-* Andmebaasist info kuvamine -
+* Kasutaja registreerimine - kasutajal peab olema kolmanda iteratsiooni lõpuks võimalik end registreerida, nii et andmebaas ja teenus mäletaks kasutajat ka edaspidi ning looks seose kasutaja loodud kirjete ja teostatud tehingute vahel.
+* Kasutaja salvestamine andmebaasi - registreeritud kasutaja salvestatakse andmebaasi ning luuakse nn kliendikonto, millele andmebaas omastab konkreetse kontoga siduva ID.
+* Rollivaliku tegemine - nii registreerunud kasutajal, kui ka kasutajal, kes kasutab teenust ilma registreerimata (ka I iteratsioonis) on võimalik valida vastav roll, mis näitab Talle relevantseid kirjeid ja laseb vastava infovoo alla lisada oma kirje.
+* Andmebaasist info kuvamine - andmebaas kuvab juba lisatud kirjeid ning aitab orienteeruda läbi filtrite. Luuakse otsinguvõimalus, mis kasutab ja filtreerib kirjeid andmebaasist.
 
 ### Mittefunktsionaalsed nõuded
- * Kasutajasõbralikkus - 
- * Disain - 
+ * Kasutajasõbralikkus - veebirakendust peab olema mugav kasutada ning kõik kirjed peavad olema võimalikult lihtsa ülesehitusega suurendades seeläbi kasutaja arusaama teenuse toimimisest.
+ * Disain - veebirakenduse ülesehitus peab olema maitsekas ning toetama veebirakenduses orienteerumist. Disaini eesmärk on ka jääda kasutajale meelde, et kutsuda läbi hea disaini ning parima kasutajasõbralikkuse kliente tagasi meie teenust kasutama. 
+
+## Koosolekute protokollid
+### 13. veebruar
+ * Projektiplaani koostamine/rollide jagamine
+ * Tehnoloogia ning lahenduse väljatöötamine
+ * Visiooni loomine kursuse lõpuks
+
+### 20. veebruar
+ * Vahekokkuvõte
+ * Tekkinud probleemide lahtimõtestamine ning lahenduse leidmine
+ * Kasutavate tehnoloogiate selgitamine (Aurelia jms)
+ * Valmisoleva testimine
+ * Arengueesmärkide seadmine 
+ * Kodutöö arutamine
+
+### 8. veeburar
+ * 
+ *
+ *
