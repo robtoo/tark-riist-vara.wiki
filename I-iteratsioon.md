@@ -31,6 +31,6 @@ Oleme välja arendamas platvormi, millel on lõpuks võimalik läbi kasutajaliid
  * Kodutöö arutamine
 
 ### 8. veeburar
- * 
- *
- *
+ * Töö ülevaatamine & testimine
+ * I iteratsiooni kaitsmise arutamine
+ * Projektiplaani muutused
