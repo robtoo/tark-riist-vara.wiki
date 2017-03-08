@@ -16,7 +16,7 @@ Oleme välja arendamas platvormi, millel on lõpuks võimalik läbi kasutajaliid
  * Hallatatavus/Hooldatavus - süsteemi haldamine/hooldamine peab olema süsteemiadministraatorile võimalikult mugav ning lihtne. 
  * Stabiilsus - süsteem peab säilitama ka oma töö suuremahulise võrguliikluse korral. Samuti peab vastamine ning kirjete kuvamine jms toimuma võimalikult lühikese aja jooksul, mõistlikuks hindame ligikaudu 500ms jooksul reageerimisele. Taoline soovitav tulemus on saadud keskmisena kolme veebilehe - Google, TTÜ ning BDLogistika OÜ  reageerimisaegadest. 
 
-## Koosolekute protokollid
+## Koosolekute memod
 ### 13. veebruar
  * Projektiplaani koostamine/rollide jagamine
  * Tehnoloogia ning lahenduse väljatöötamine
