@@ -5,7 +5,7 @@ Projekti arendamine hõlmab endas kolme iteratsiooni, mis on ajalises vastavuses
 
 
 
-Iteratsioon - 6.nädal 
+## I Iteratsioon - 6.nädal 
 
 
 Kasutajaliidese loomine
@@ -26,7 +26,7 @@ Esmane Ärianalüüsi koostamine
 
 
 
-Iteratsioon - 11.nädal
+## II Iteratsioon - 11.nädal
 
 
 Kasutajaliidese arendamine
@@ -47,7 +47,7 @@ Andmebaasi & Kasutajaliidese sidumine
 
 
 
-Iteratsioon - 16.nädal
+## III Iteratsioon - 16.nädal
 Andmebaasi & Kasutajaliidese omavahelise koostöö testimine & täiustamine
 
 
