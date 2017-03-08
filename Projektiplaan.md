@@ -10,9 +10,8 @@ Iteratsioon - 6.nädal
 
 Kasutajaliidese loomine
 - Teenuse kasutajate rollivalikute loomine (Kauba vedaja/veoteenuse pakkuja & kauba saatja).
-- Teenuse kasutaja saab luua kirjeid veebirakenduses.
 - Kuvatakse relevantne informatsioon vastavalt rollivalikule.
-- Kasutajaliidese testimine, esialgne demo ning kirjete lisamine.
+- Kasutajaliidese testimine, esialgne demo.
 
 
 Andmebaasi loomine
@@ -32,6 +31,7 @@ Iteratsioon - 11.nädal
 
 Kasutajaliidese arendamine
 - Kliendi registreerimise kohustus Kasutajaliideses.
+- Teenuse kasutaja saab luua kirjeid veebirakenduses.
 - Kasutajaliidese täiustamine, disainimine.
 - Kirjete infotulpade lisamine ning täiustamine
 - Kirjetele timestamp’i lisamine.
