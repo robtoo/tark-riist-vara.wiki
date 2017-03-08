@@ -34,3 +34,7 @@ Oleme välja arendamas platvormi, millel on lõpuks võimalik läbi kasutajaliid
  * Töö ülevaatamine & testimine
  * I iteratsiooni kaitsmise arutamine
  * Projektiplaani muutused
+
+## Hetkel valmisolevad asjad
+ * Esialgne veebirakenduse demo HTML kujul
+ * Andmebaas
