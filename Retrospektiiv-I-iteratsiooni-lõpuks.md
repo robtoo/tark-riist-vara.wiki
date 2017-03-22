@@ -7,3 +7,7 @@
 ##  Negatiivne asi:
 * Tuleks ühtlustada töövoogu ning planeerida aega paremini. Pigem tuleks teha koguaeg midagi, kui harva palju, see tagab arenduse stabiilsuse ning aitab ka taskidega järjel püsida.
 * Tuntakse puudust kolmandast arendajast, üldiselt aga ollakse kõigi tehtud panusega rahul.
+
+## Töö muudab efektiivsemaks:
+* Iganädalased kokkusaamised, vajadusel rohkem
+* Töövoo ühtlustamine, teeme iga päev midagi, selle asemel, et teha nädalas ühe korraga palju.
