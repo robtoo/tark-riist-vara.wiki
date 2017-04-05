@@ -1,15 +1,17 @@
 ## II iteratsioon, valminud on:
-* Kliendi registreerimine
-* Täiustatud kirjed 
-* Andmebaas suhtleb front-endiga
+* Toimiv navigatsioon
+* Front-end Aurelias
+* Back-end Springbootis
+* Back-end, front-end ja andmebaas suhtlevad omavahel.
+* Veebilehel kuvatakse sisestatud kirjeid
 ### Hindame II iteratsiooni täitmist 95% ulatuses. 
 
 ### Tegemata on: 
-* Kirjete timestamp
-*
+* Kasutajate registreerimine
+* 
 * 
 
 ## II iteratsiooni käigus tekkinud probleemid
-* 
+* Pikk jamamine backendiga
 *
 * 
