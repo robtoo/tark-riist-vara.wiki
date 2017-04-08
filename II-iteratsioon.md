@@ -1,17 +1,20 @@
 ## II iteratsioon, valminud on:
-* Toimiv navigatsioon
-* Front-end Aurelias
-* Back-end Springbootis
-* Back-end, front-end ja andmebaas suhtlevad omavahel.
-* Veebilehel kuvatakse sisestatud kirjeid
-### Hindame II iteratsiooni täitmist 95% ulatuses. 
+* 
+* 
+* 
+* 
+### Hindame II iteratsiooni täitmist XXX% ulatuses. 
 
 ### Tegemata on: 
-* Kasutajate registreerimine
 * 
 * 
+ 
 
 ## II iteratsiooni käigus tekkinud probleemid
-* Pikk jamamine backendiga
-*
 * 
+*
+
+## Panus iga osaleja kaupa
+* Kelli - 
+* Sirelin -
+* Robert - kõik aruandluse ja analüüsiga seonduv. II iteratsiooni aruande koostamine. Projektijuhtimine ning tiimi töö koordineerimine. 
