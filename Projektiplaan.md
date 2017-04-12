@@ -16,7 +16,6 @@ Kasutajaliidese loomine
 
 Andmebaasi loomine
 - Andmebaasi lisatakse põhikirjed ning luuakse filtreerimise alused.
--Andmebaasi testimine. 
 
 
 Esmane Ärianalüüsi koostamine
@@ -30,11 +29,10 @@ Esmane Ärianalüüsi koostamine
 
 
 Kasutajaliidese arendamine
-- Kliendi registreerimise kohustus Kasutajaliideses.
+- Kliendi registreerimise kohustus Kasutajaliideses. *
 - Teenuse kasutaja saab luua kirjeid veebirakenduses.
 - Kasutajaliidese täiustamine, disainimine.
 - Kirjete infotulpade lisamine ning täiustamine
-- Kirjetele timestamp’i lisamine.
 
 
 Andmebaasi täiustamine
@@ -42,14 +40,16 @@ Andmebaasi täiustamine
 
 
 Andmebaasi & Kasutajaliidese sidumine
-Ärianalüüsi täiustamine
+- Ärianalüüsi täiustamine
 - Vastavalt sihtturu vajadustele Kasutajaliidese kohandamine.
 
 
 
 ## III Iteratsioon - 16.nädal
-Andmebaasi & Kasutajaliidese omavahelise koostöö testimine & täiustamine
-
+- Andmebaasi & Kasutajaliidese omavahelise koostöö testimine & täiustamine
+- Kasutajate registreerimine
+- Kirjed kustuvad, kui kuupäev on möödas
+- Testimine
 
 
 
