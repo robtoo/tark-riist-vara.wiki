@@ -11,7 +11,7 @@
 
 ## II iteratsiooni käigus tekkinud probleemid
 * Backendi ja andmebaasi sidumine võttis oodatavast kauem aega
-* Unit testingus on viga sees, mida ei suutnud õigeks ajaks leida
+* Testimisse peab veel süvenema
 
 ## Panus iga osaleja kaupa
 * Kelli - Andmebaasi tabelite tegemine, ühendamine UI ja back-endiga, andmete saatmine andmebaasi ja andmebaasist kuvamine 
