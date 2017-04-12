@@ -7,7 +7,7 @@
 
 ### Tegemata on: 
 * Kasutajate registreerimiskohustus
-* Unit testing 
+* Testimine poolik
 
 ## II iteratsiooni käigus tekkinud probleemid
 * Backendi ja andmebaasi sidumine võttis oodatavast kauem aega
