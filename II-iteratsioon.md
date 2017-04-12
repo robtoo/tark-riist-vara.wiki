@@ -7,7 +7,7 @@
 
 ### Tegemata on: 
 * Kasutajate registreerimiskohustus
-* Kirjetele timestamp'i lisamine
+
  
 
 ## II iteratsiooni käigus tekkinud probleemid
@@ -15,6 +15,6 @@
 * 
 
 ## Panus iga osaleja kaupa
-* Kelli - 
+* Kelli - Andmebaasi tabelite tegemine, ühendamine UI ja back-endiga, andmete saatmine andmebaasi ja andmebaasist kuvamine 
 * Sirelin - 
 * Robert - kõik aruandluse ja analüüsiga seonduv. II iteratsiooni aruande koostamine. Projektijuhtimine ning tiimi töö koordineerimine. 
