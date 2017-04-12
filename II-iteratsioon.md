@@ -16,5 +16,5 @@
 
 ## Panus iga osaleja kaupa
 * Kelli - 
-* Sirelin -
+* Sirelin - 
 * Robert - kõik aruandluse ja analüüsiga seonduv. II iteratsiooni aruande koostamine. Projektijuhtimine ning tiimi töö koordineerimine. 
