@@ -18,4 +18,11 @@ Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 
 ## Burndown chart
 
+## Retrospektiiv
+### Positiivne
+
+### Negatiivne
+
+### Mida oleme õppinud & mis võinuks olla teisiti?
+
 ## Diagrammid
