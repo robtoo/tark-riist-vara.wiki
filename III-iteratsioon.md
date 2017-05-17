@@ -3,6 +3,12 @@ Käesoleva aine raames oleme loonud tarkvara vahendamaks kaupade logistikateenus
 Leiame, et taoline tarkvara on Eesti turul veel lõplikult välja arendamata ning soovime selle turutühimiku täita. Meie teenuse eelisena näeme madalamaid hindu ja seeläbi ka turukorrelatsiooni, kuna maismaaveonduses on tekkinud hetkel olukord, kus suured kaubamahud koonduvad eelkõige suurfirmade kätte. Visioonina näeme, et läbi meie on võimalik muuta kullerteenus ning kaupade transport kiiremaks ja ka odavamaks. 
 
 ## Teenuse-/tootetest
+Teenuse testi viisime läbi Google Froms keskkonnas küsitluse põhimõttel. Küsitluses küsisime, kas inimesed oleksid huvitatud sellise teenuse kasutamisest ning mis on nende ajendiks. Samuti uurisime küsitluses inimeste riskihinnanguid taolisele teenusele. 
+Vastuste osakaal (Jah/Ei) jagunes vastavalt 57,1% & 42,9%. Seega suurem osa vastanutest oleks huvitatud meie teenuse kasutamisest. 
+Positiivse (JAH) vastuse korral toodi ajendiks maismaaveonduse mugavnemist ning loodeti, et taoline teenus toimub soodsamatel tingimustel, kui olemasolevad lahendused. Vastustest võib järeldada, et vastanute jaoks on ka pakutava teenuse kiirusel tähtis osakaal. 
+EI vastuste korral toodi välja usaldusväärsuse puudumist ning turvariski tundliku ja hinnalise kauba transportimisel.
+Suurimateks riskifaktoriks oli vastanute jaoks kaupa õigeaegne ning korrektne sihtkohta jõudmine ning kaupade privaatsus ning vargus. 
+Kokkuvõtlikult leiame, et inimesed oleksid valmis taolist teenust kasutama, tingimused ning vastutus tuleb paika panna läbi lepingute ja leiame, et see ei ole probleemiks.  
 
 # Iteratsiooniaruanne
 ## III iteratsiooniks on valminud:
@@ -10,6 +16,9 @@ Täiemahuline toode, mis baseerub veebirakendusel, milles saab logida sisse, oma
 Rakendus salvestab kõik loodud kirjed andmebaasidesse. 
 Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 ## III iteratsiooni käigus tekkinud probleemid: 
+* Varasemalt tehtud vea tuvastamine ning muutmine - Aurelia & Google Login ei ühildunud.
+* Google Login'i & Spring'i ühildamine
+* Unit-testid
 
 ### Iga liikme panus: 
 * Sirelin Tallo - 
