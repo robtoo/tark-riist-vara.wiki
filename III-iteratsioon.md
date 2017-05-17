@@ -12,17 +12,17 @@ Kokkuvõtlikult leiame, et inimesed oleksid valmis taolist teenust kasutama, tin
 
 # Iteratsiooniaruanne
 ## III iteratsiooniks on valminud:
-Täiemahuline toode, mis baseerub veebirakendusel, milles saab logida sisse, omades Google kontot, lisada ning vaadata loodud kirjeid ning mis kuvab teiste kasutajate kirjed voona avalehel vastavalt tehtud rollivalikule. 
+Täiemahuline toode, mis baseerub veebirakendusel, milles saab logida sisse, omades Google kontot(hetkel ei tööta!), lisada ning vaadata loodud kirjeid ning mis kuvab teiste kasutajate kirjed voona avalehel vastavalt tehtud rollivalikule. 
 Rakendus salvestab kõik loodud kirjed andmebaasidesse. 
 Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 ## III iteratsiooni käigus tekkinud probleemid: 
 * Varasemalt tehtud vea tuvastamine ning muutmine - Aurelia & Google Login ei ühildunud.
 * Google Login'i & Spring'i ühildamine
-* Unit-testid
+* Integratsioonitestid
 
 ### Iga liikme panus: 
-* Sirelin Tallo - 
-* Kelli Sepp - 
+* Sirelin Tallo - Sisselogimine, UI, otsingumootor
+* Kelli Sepp - Backendi ja otsingu ühildamine, filtrid (uuemad kirjed eespool), integratsioonitestid, kirjete kustutamine
 * Robert Toomsalu - Projektijuhtimine, tiimi töö koordineerimine. III iteratsiooni aruanne. Läbi viidud uuring teenuse kasutatavuse ning potentsiaalsete kasutajate riskihinnang. Vajalikkude diagrammide loomine III iteratsiooniks. Äriloogika analüüs.
 
 ## Mida oleme õppinud & mis võinuks olla teisiti?
