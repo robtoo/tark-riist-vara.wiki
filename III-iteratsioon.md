@@ -22,7 +22,7 @@ Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 
 ### Iga liikme panus: 
 * Sirelin Tallo - Sisselogimine, UI, otsingumootor
-* Kelli Sepp - Backendi ja otsingu ühildamine, filtrid (uuemad kirjed eespool), integratsioonitestid, kirjete kustutamine
+* Kelli Sepp - Backendi ja Aurelia ühildamine, filtrid (uuemad kirjed eespool), integratsioonitestid, kirjete kustutamine
 * Robert Toomsalu - Projektijuhtimine, tiimi töö koordineerimine. III iteratsiooni aruanne. Läbi viidud uuring teenuse kasutatavuse ning potentsiaalsete kasutajate riskihinnang. Vajalikkude diagrammide loomine III iteratsiooniks. Äriloogika analüüs.
 
 ## Mida oleme õppinud & mis võinuks olla teisiti?
