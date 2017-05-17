@@ -28,9 +28,10 @@ Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 ## Mida oleme õppinud & mis võinuks olla teisiti?
 
 ## Burndown chart
-
+[Burndown chart ](http://imgur.com/a/bRq5f)
 
 ## Diagrammid
  [Teenuse klassidiagramm](http://imgur.com/a/7wDcv)
-[Kirje lisamine](http://imgur.com/a/bRq5f)
+ [Kirje lisamine](http://imgur.com/a/bRq5f)
+
 ![Sisse logimine](http://imgur.com/a/bRq5f)
