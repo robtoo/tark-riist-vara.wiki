@@ -31,5 +31,5 @@ Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 
 
 ## Diagrammid
-### Teenuse klassidiagramm
  [Teenuse klassidiagramm](http://imgur.com/a/7wDcv)
+[Kirje lisamine](http://imgur.com/a/bRq5f)
