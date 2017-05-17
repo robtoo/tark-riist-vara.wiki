@@ -31,6 +31,6 @@ Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 
 
 ## Diagrammid
-![Teenuse klassidiagramm](http://imgur.com/a/7wDcv)
+![Teenuse klassidiagramm](<blockquote class="imgur-embed-pub" lang="en" data-id="a/7wDcv"><a href="//imgur.com/7wDcv"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
 
 ![Kirje lisamise diagramm](http://imgur.com/a/bRq5f)
