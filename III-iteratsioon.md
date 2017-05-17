@@ -12,7 +12,7 @@ Kokkuvõtlikult leiame, et inimesed oleksid valmis taolist teenust kasutama, tin
 
 # Iteratsiooniaruanne
 ## III iteratsiooniks on valminud:
-Täiemahuline toode, mis baseerub veebirakendusel, milles saab logida sisse, omades Google kontot(hetkel ei tööta!), lisada ning vaadata loodud kirjeid ning mis kuvab teiste kasutajate kirjed voona avalehel vastavalt tehtud rollivalikule. 
+95% ulatuses toode, mis baseerub veebirakendusel, milles saab logida sisse, omades Google kontot(hetkel ei tööta!), lisada ning vaadata loodud kirjeid ning mis kuvab teiste kasutajate kirjed voona avalehel vastavalt tehtud rollivalikule. 
 Rakendus salvestab kõik loodud kirjed andmebaasidesse. 
 Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 ## III iteratsiooni käigus tekkinud probleemid: 
