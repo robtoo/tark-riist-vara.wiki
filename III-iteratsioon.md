@@ -25,13 +25,9 @@ Leiame, et oleme ... täitnud aine alguses koostatud Projektiplaani.
 * Kelli Sepp - 
 * Robert Toomsalu - Projektijuhtimine, tiimi töö koordineerimine. III iteratsiooni aruanne. Läbi viidud uuring teenuse kasutatavuse ning potentsiaalsete kasutajate riskihinnang. Vajalikkude diagrammide loomine III iteratsiooniks. Äriloogika analüüs.
 
+## Mida oleme õppinud & mis võinuks olla teisiti?
+
 ## Burndown chart
 
-## Retrospektiiv
-### Positiivne
-
-### Negatiivne
-
-### Mida oleme õppinud & mis võinuks olla teisiti?
 
 ## Diagrammid
